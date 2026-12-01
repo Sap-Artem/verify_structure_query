@@ -1,0 +1,30 @@
+digraph TO_BE {
+ graph [bgcolor="white", pad=.25, nodesep=.35, ranksep=.42, fontname="DejaVu Sans"];
+ node [shape=box, style="rounded,filled", fillcolor="#EDF4FC", color="#577495", fontname="DejaVu Sans", fontsize=12, margin=".14,.08"];
+ edge [color="#577495", fontname="DejaVu Sans", fontsize=10];
+ start [shape=circle, label="", width=.17, height=.17, fixedsize=true, style=filled, fillcolor="#23374E"];
+ end [shape=doublecircle, label="", width=.22, height=.22, fixedsize=true, style=filled, fillcolor="#23374E"];
+ input [label="Получить подготовленный запрос"];
+ compile [label="LLM извлекает условия и их типы\nСохранить версию спецификации"];
+ validate [label="Проверить схему и условия\nПостроить и проверить три стратегии"];
+ ok [shape=diamond, style=filled, fillcolor="#FFF3DC", label="Проверка пройдена?"];
+ show [label="Показать условия, диагностику\nи план с ослаблениями"];
+ review [shape=diamond, style=filled, fillcolor="#FFF3DC", label="Решение рекрутера"];
+ error [label="Показать ошибки\nи исходные фрагменты"];
+ fix [shape=diamond, style=filled, fillcolor="#FFF3DC", label="Исправить?"];
+ update [label="Сохранить правку\nкак новую версию"];
+ guard [shape=diamond, style=filled, fillcolor="#FFF3DC", label="Есть доступ и подтверждена\nактуальная версия?"];
+ run [label="Исполнить план через ORM\nРанжировать в пределах стратегии"];
+ log [label="Сохранить результат и задержки\nПоказать уровни и отклонения"];
+ stop [label="Завершить поиск\nбез выполнения SQL"];
+ start -> input -> compile -> validate -> ok;
+ ok -> show [label="Да"]; show -> review;
+ ok -> error [label="Нет"]; error -> fix;
+ fix -> update [label="Да"]; fix -> stop [label="Нет"];
+ review -> update [label="Правка"]; review -> stop [label="Отмена"]; review -> guard [label="Подтверждение"];
+ update -> validate [constraint=false];
+ guard -> run [label="Да"]; guard -> stop [label="Нет"];
+ run -> log -> end; stop -> end;
+ {rank=same; show; error}
+ {rank=same; review; fix; update}
+}

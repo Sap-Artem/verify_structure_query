@@ -1,0 +1,36 @@
+digraph Components {
+ graph [bgcolor="white", pad=.25, nodesep=.32, ranksep=.50, splines=polyline];
+ node [shape=component, style=filled, fillcolor="#EDF4FC", color="#577495", fontname="DejaVu Sans", fontsize=11, margin=".11,.08"];
+ edge [color="#577495", fontname="DejaVu Sans", fontsize=9];
+ subgraph cluster_work {
+  label="Рабочий контур SQL-HR"; fontname="DejaVu Sans"; color="#AFC4D9"; style=rounded;
+  ui [label="Интерфейс рекрутера"];
+  orch [label="Оркестратор\nи контроль доступа"];
+  compiler [label="Адаптер\nкомпилятора"];
+  verify [label="Валидатор и\nпостроитель стратегий"];
+  orm [label="ORM-исполнитель"];
+  ranker [label="Локальный\nреранкер"];
+  db [shape=cylinder, label="База профилей"];
+  store [shape=cylinder, label="Версии и журнал"];
+  rules [shape=note, label="Схема и правила"];
+  ui -> orch [label="Запрос, правка,\nподтверждение"];
+  orch -> compiler [label="Текст и профиль полей"];
+  orch -> verify [label="Версия условий"];
+  orch -> orm [label="Подтверждённый план"];
+  orch -> store [label="Версия и запуск"];
+  verify -> rules;
+  orm -> db [label="Параметризованный SQL"];
+  orm -> ranker [label="Ограниченная выдача"];
+ }
+ subgraph cluster_eval {
+  label="Экспериментальный контур"; fontname="DejaVu Sans"; color="#AFC4D9"; style=rounded;
+  eval [label="Модуль оценки\nи адаптеры вариантов"];
+  snapshot [shape=cylinder, label="Снимок корпуса,\nэталоны и манифесты"];
+  eval -> snapshot [label="Чтение и запись\nартефактов"];
+ }
+ model [label="Локальная LLM или API"];
+ compiler -> model [label="Разрешённый текст\nи контракт полей"];
+ eval -> verify [style=dashed, label="Тот же интерфейс\nв стенде"];
+ eval -> orm [style=dashed, label="Тот же ORM\nна снимке"];
+ eval -> model [style=dashed, label="Две конфигурации"];
+}

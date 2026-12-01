@@ -1,0 +1,18 @@
+digraph AS_IS {
+ graph [bgcolor="white", pad=.25, nodesep=.35, ranksep=.38, fontname="DejaVu Sans"];
+ node [shape=box, style="rounded,filled", fillcolor="#EDF4FC", color="#577495", fontname="DejaVu Sans", fontsize=12, margin=".15,.08"];
+ edge [color="#577495", fontname="DejaVu Sans", fontsize=10];
+ start [shape=circle, label="", width=.17, height=.17, fixedsize=true, style=filled, fillcolor="#23374E"];
+ end [shape=doublecircle, label="", width=.22, height=.22, fixedsize=true, style=filled, fillcolor="#23374E"];
+ input [label="Диалоговый компонент передаёт\nподготовленный запрос"];
+ bundle [label="LLM заполняет Ideal, Fit и Fallback\nв QuerySpecBundle"];
+ query [label="Типизация и ORM-фильтры\nТри выборки и их размеры"];
+ choose [label="Выбор первой непустой стратегии\nили пополнение по эвристике"];
+ rerank [label="Реранкинг выбранных профилей"];
+ check [shape=diamond, style=filled, fillcolor="#FFF3DC", label="Нужна ещё итерация\nи лимит не исчерпан?"];
+ result [label="Вернуть результат поиска"];
+ start -> input -> bundle -> query -> choose -> rerank -> check;
+ check -> bundle [label="Да · изменить условия", constraint=false];
+ check -> result [label="Нет"];
+ result -> end;
+}

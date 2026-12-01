@@ -1,0 +1,28 @@
+digraph ER {
+ graph [bgcolor="white", pad=.25, nodesep=.45, ranksep=.66, splines=polyline];
+ node [shape=box, style=filled, fillcolor="#EDF4FC", color="#577495", fontname="DejaVu Sans", fontsize=11, margin=".11,.09"];
+ edge [dir=none, color="#577495", fontname="DejaVu Sans", fontsize=9, labeldistance=1.35];
+ vacancy [label="ВАКАНСИЯ\nvacancy_id (PK)"];
+ request [label="ЗАПРОС\nrequest_id (PK)\nvacancy_id (FK, опц.), исходный текст"];
+ config [label="КОНФИГУРАЦИЯ\nconfig_id (PK)\nМанифест, версии, лимиты"];
+ spec [label="ВЕРСИЯ СПЕЦИФИКАЦИИ\nspec_id (PK), request_id (FK)\nТип источника, дерево AND/OR\nВерсии схемы и правил\nДиагностика, подтверждение"];
+ req [label="УСЛОВИЕ\ncondition_id (PK), spec_id (FK)\nПоле, оператор, значение, тип\nИсходный фрагмент"];
+ strat [label="СТРАТЕГИЯ\n(spec_id FK, вид) (PK)\nПредикат, ослабления"];
+ run [label="ЗАПУСК\nrun_id (PK), config_id (FK)\nspec_id (FK), статус, задержки"];
+ person [label="ПРОФИЛЬ В КОРПУСЕ\n(версия корпуса, profile_id) (PK)"];
+ relevance [label="ОЦЕНКА РЕЛЕВАНТНОСТИ\nЗапрос, профиль, протокол (PK)\nОценка"];
+ result [label="РЕЗУЛЬТАТ\nЗапуск, профиль (PK)\nРанг, уровень, отклонения"];
+ vacancy -> request [taillabel="0..1", headlabel="0..*"];
+ request -> spec [taillabel="1", headlabel="0..*"];
+ spec -> req [taillabel="1", headlabel="0..*"];
+ spec -> strat [taillabel="1", headlabel="0..3"];
+ spec -> run [taillabel="1", headlabel="0..*"];
+ config -> run [taillabel="1", headlabel="0..*"];
+ request -> relevance [taillabel="1", headlabel="0..*"];
+ run -> result [taillabel="1", headlabel="0..*"];
+ person -> result [taillabel="1", headlabel="0..*"];
+ person -> relevance [taillabel="1", headlabel="0..*"];
+ {rank=same; request; config}
+ {rank=same; spec; person}
+ {rank=same; req; strat; run; relevance}
+}
