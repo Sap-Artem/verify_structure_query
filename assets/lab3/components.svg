@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="375" viewBox="0 0 760 375">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#222"/></marker></defs>
+<style>text { font-family: Arial, sans-serif; fill: #222; stroke: none; }</style>
+<rect width="760" height="375" fill="white"/>
+<g fill="white" stroke="#222" stroke-width="1.5">
+<rect x="268" y="20" width="224" height="45" rx="0"/><text x="380.0" y="42.5" text-anchor="middle" font-size="15" dominant-baseline="middle">Интерфейс рекрутера</text><rect x="474" y="25" width="12" height="9"/><rect x="471" y="27" width="6" height="2"/><rect x="471" y="31" width="6" height="2"/>
+<rect x="268" y="100" width="224" height="45" rx="0"/><text x="380.0" y="122.5" text-anchor="middle" font-size="15" dominant-baseline="middle">Сервер SQL-HR</text><rect x="474" y="105" width="12" height="9"/><rect x="471" y="107" width="6" height="2"/><rect x="471" y="111" width="6" height="2"/>
+<rect x="20" y="196" width="218" height="50" rx="0"/><text x="129.0" y="221.0" text-anchor="middle" font-size="15" dominant-baseline="middle">Адаптер компилятора</text><rect x="220" y="201" width="12" height="9"/><rect x="217" y="203" width="6" height="2"/><rect x="217" y="207" width="6" height="2"/>
+<rect x="268" y="196" width="224" height="50" rx="0"/><text x="380.0" y="221.0" text-anchor="middle" font-size="15" dominant-baseline="middle">Валидатор и построитель</text><rect x="474" y="201" width="12" height="9"/><rect x="471" y="203" width="6" height="2"/><rect x="471" y="207" width="6" height="2"/>
+<rect x="528" y="196" width="212" height="50" rx="0"/><text x="634.0" y="221.0" text-anchor="middle" font-size="15" dominant-baseline="middle">ORM-исполнитель</text><rect x="722" y="201" width="12" height="9"/><rect x="719" y="203" width="6" height="2"/><rect x="719" y="207" width="6" height="2"/>
+<rect x="20" y="300" width="218" height="50" rx="0"/><text x="129.0" y="325.0" text-anchor="middle" font-size="15" dominant-baseline="middle">LLM</text><rect x="220" y="305" width="12" height="9"/><rect x="217" y="307" width="6" height="2"/><rect x="217" y="311" width="6" height="2"/>
+<rect x="268" y="300" width="224" height="50" rx="0"/><text x="380.0" y="325.0" text-anchor="middle" font-size="15" dominant-baseline="middle">Локальный реранкер</text><rect x="474" y="305" width="12" height="9"/><rect x="471" y="307" width="6" height="2"/><rect x="471" y="311" width="6" height="2"/>
+<rect x="528" y="300" width="212" height="50" rx="0"/><text x="634.0" y="325.0" text-anchor="middle" font-size="15" dominant-baseline="middle">PostgreSQL · candidates</text>
+<path d="M380 65 V100" fill="none" marker-end="url(#arrow)"/>
+<path d="M268 122 H129 V196" fill="none" marker-end="url(#arrow)"/>
+<path d="M380 145 V196" fill="none" marker-end="url(#arrow)"/>
+<path d="M492 122 H634 V196" fill="none" marker-end="url(#arrow)"/>
+<path d="M129 246 V300" fill="none" marker-end="url(#arrow)"/>
+<path d="M634 246 V300" fill="none" marker-end="url(#arrow)"/>
+<path d="M565 246 V273 H380 V300" fill="none" marker-end="url(#arrow)"/>
+<text x="196" y="111" text-anchor="middle" font-size="12" dominant-baseline="middle">Текст запроса</text>
+<text x="418" y="173" text-anchor="middle" font-size="12" dominant-baseline="middle">QuerySpec</text>
+<text x="606" y="111" text-anchor="middle" font-size="12" dominant-baseline="middle">Подтверждённый план</text>
+<text x="478" y="263" text-anchor="middle" font-size="12" dominant-baseline="middle">Выборка</text>
+<text x="655" y="273" text-anchor="middle" font-size="12" dominant-baseline="middle">SQL</text>
+</g>
+</svg>

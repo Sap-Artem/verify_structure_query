@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="785" height="665" viewBox="0 0 785 665">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#222"/></marker></defs>
+<style>text { font-family: Arial, sans-serif; fill: #222; stroke: none; }</style>
+<rect width="785" height="665" fill="white"/>
+<g fill="white" stroke="#222" stroke-width="1.5">
+<rect x="195" y="48" width="260" height="38" rx="7"/><text x="325.0" y="67.0" text-anchor="middle" font-size="15" dominant-baseline="middle">Получить QuerySpec</text>
+<rect x="195" y="108" width="260" height="38" rx="7"/><text x="325.0" y="127.0" text-anchor="middle" font-size="15" dominant-baseline="middle">Проверить и построить план</text>
+<path d="M325 86 V108" fill="none" marker-end="url(#arrow)"/>
+<circle cx="325" cy="22" r="5" fill="#222"/>
+<path d="M325 27 V48" fill="none" marker-end="url(#arrow)"/>
+<path d="M325 146 V171" fill="none" marker-end="url(#arrow)"/>
+<polygon points="325.0,171 427,202.0 325.0,233 223,202.0"/><text x="325.0" y="202.0" text-anchor="middle" font-size="15" dominant-baseline="middle">План валиден?</text>
+<path d="M325 233 V260" fill="none" marker-end="url(#arrow)"/>
+<text x="342" y="247" text-anchor="middle" font-size="12" dominant-baseline="middle">Да</text>
+<rect x="195" y="260" width="260" height="38" rx="7"/><text x="325.0" y="279.0" text-anchor="middle" font-size="15" dominant-baseline="middle">Показать план</text>
+<path d="M325 298 V326" fill="none" marker-end="url(#arrow)"/>
+<polygon points="325.0,326 432,359.0 325.0,392 218,359.0"/><text x="325.0" y="359.0" text-anchor="middle" font-size="15" dominant-baseline="middle">Решение рекрутера</text>
+<rect x="511" y="183" width="226" height="38" rx="7"/><text x="624.0" y="202.0" text-anchor="middle" font-size="15" dominant-baseline="middle">Показать диагностику</text>
+<path d="M427 202 H511" fill="none" marker-end="url(#arrow)"/>
+<text x="462" y="191" text-anchor="middle" font-size="12" dominant-baseline="middle">Нет</text>
+<path d="M624 221 V311 H370 V340" fill="none" marker-end="url(#arrow)"/>
+<rect x="511" y="340" width="226" height="38" rx="7"/><text x="624.0" y="359.0" text-anchor="middle" font-size="15" dominant-baseline="middle">Исправить QuerySpec</text>
+<path d="M432 359 H511" fill="none" marker-end="url(#arrow)"/>
+<text x="470" y="347" text-anchor="middle" font-size="12" dominant-baseline="middle">Правка</text>
+<path d="M737 359 H761 V127 H455" fill="none" marker-end="url(#arrow)"/>
+<path d="M218 359 H82 V637 H316" fill="none" marker-end="url(#arrow)"/>
+<text x="126" y="346" text-anchor="middle" font-size="12" dominant-baseline="middle">Отмена</text>
+<path d="M325 392 V420" fill="none" marker-end="url(#arrow)"/>
+<text x="433" y="406" text-anchor="middle" font-size="12" dominant-baseline="middle">Подтвердить валидный план</text>
+<rect x="195" y="420" width="260" height="38" rx="7"/><text x="325.0" y="439.0" text-anchor="middle" font-size="15" dominant-baseline="middle">Отобрать по Fallback</text>
+<rect x="195" y="478" width="260" height="38" rx="7"/><text x="325.0" y="497.0" text-anchor="middle" font-size="15" dominant-baseline="middle">Присвоить уровень</text>
+<rect x="195" y="536" width="260" height="38" rx="7"/><text x="325.0" y="555.0" text-anchor="middle" font-size="15" dominant-baseline="middle">Ранжировать и показать выдачу</text>
+<path d="M325 458 V478" fill="none" marker-end="url(#arrow)"/>
+<path d="M325 516 V536" fill="none" marker-end="url(#arrow)"/>
+<path d="M325 574 V628" fill="none" marker-end="url(#arrow)"/>
+<circle cx="325" cy="637" r="9"/><circle cx="325" cy="637" r="5" fill="#222"/>
+</g>
+</svg>

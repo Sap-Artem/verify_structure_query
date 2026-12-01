@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="535" viewBox="0 0 580 535">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#222"/></marker></defs>
+<style>text { font-family: Arial, sans-serif; fill: #222; stroke: none; }</style>
+<rect width="580" height="535" fill="white"/>
+<g fill="white" stroke="#222" stroke-width="1.5">
+<rect x="115" y="48" width="260" height="38" rx="7"/><text x="245.0" y="67.0" text-anchor="middle" font-size="15" dominant-baseline="middle">Принять запрос</text>
+<rect x="115" y="108" width="260" height="38" rx="7"/><text x="245.0" y="127.0" text-anchor="middle" font-size="15" dominant-baseline="middle">Сформировать три спецификации</text>
+<rect x="115" y="168" width="260" height="38" rx="7"/><text x="245.0" y="187.0" text-anchor="middle" font-size="15" dominant-baseline="middle">Выполнить три ORM-запроса</text>
+<rect x="115" y="228" width="260" height="38" rx="7"/><text x="245.0" y="247.0" text-anchor="middle" font-size="15" dominant-baseline="middle">Отобрать кандидатов</text>
+<rect x="115" y="288" width="260" height="38" rx="7"/><text x="245.0" y="307.0" text-anchor="middle" font-size="15" dominant-baseline="middle">Ранжировать выдачу</text>
+<path d="M245 86 V108" fill="none" marker-end="url(#arrow)"/>
+<path d="M245 146 V168" fill="none" marker-end="url(#arrow)"/>
+<path d="M245 206 V228" fill="none" marker-end="url(#arrow)"/>
+<path d="M245 266 V288" fill="none" marker-end="url(#arrow)"/>
+<circle cx="245" cy="22" r="5" fill="#222"/>
+<path d="M245 27 V48" fill="none" marker-end="url(#arrow)"/>
+<path d="M245 326 V348" fill="none" marker-end="url(#arrow)"/>
+<polygon points="245.0,348 360,379.0 245.0,410 130,379.0"/><text x="245.0" y="379.0" text-anchor="middle" font-size="15" dominant-baseline="middle">Повторить поиск?</text>
+<path d="M245 410 V438" fill="none" marker-end="url(#arrow)"/>
+<rect x="115" y="438" width="260" height="38" rx="7"/><text x="245.0" y="457.0" text-anchor="middle" font-size="15" dominant-baseline="middle">Показать результат</text>
+<text x="267" y="424" text-anchor="middle" font-size="12" dominant-baseline="middle">Нет</text>
+<path d="M360 379 H528 V127 H375" fill="none" marker-end="url(#arrow)"/>
+<text x="505" y="367" text-anchor="middle" font-size="12" dominant-baseline="middle">Да</text>
+<path d="M245 476 V503" fill="none" marker-end="url(#arrow)"/>
+<circle cx="245" cy="512" r="9"/><circle cx="245" cy="512" r="5" fill="#222"/>
+</g>
+</svg>
